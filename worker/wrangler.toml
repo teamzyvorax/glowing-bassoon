@@ -1,0 +1,8 @@
+name = "zyvora-license-api"
+main = "index.js"
+compatibility_date = "2026-12-12"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zyvora-licenses"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
